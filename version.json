@@ -1,6 +1,6 @@
 {
   "versionCode": 2,
   "versionName": "1.0.1",
-  "apkUrl": "https://github.com/tuongcuop/phimhub/releases/download/v1.0.1/app-debug.apk",
-  "releaseNotes": "- Chặn màn hình chờ khi xem phim\n- Thêm nút đổi server trong trình phát"
+  "apkUrl": "https://github.com/tuongcuop/phimhub/releases/download/v1.0.1/phimhub-v1.0.1-debug.apk",
+  "releaseNotes": "Bug fixed"
 }
